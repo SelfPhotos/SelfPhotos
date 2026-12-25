@@ -105,41 +105,15 @@ Built with Rust for Windows and macOS, with Linux coming soon; includes automati
 
 Self Photos can scan photos and videos from your computer, external drives, and NAS, and index scattered memories into one local media library. Browse photos from computers, phones, external drives, and network storage in one place.
 
-### Build a unified local library
-
-Automatically extract shooting time, location, and other information from EXIF metadata, and display it on the timeline and map pages
-
-### Scan local drives
-
-Add photos from folders across your computer
-
-### Back up your phone
-
-Back up Android or iPhone photos to your computer
-
-### Scan external drives
-
-Browse photos and videos on portable drives
-
-### Scan NAS media
-
-Scan and index photos and videos on NAS directly through SMB, without copying files to your computer first
-
-### Connect WebDAV storage
-
-Bring photos from WebDAV-compatible storage into your library
-
-### Flexible scan rules
-
-Specify scan paths, exclude folders, and configure nested path rules; set a file-size threshold to filter out icons, cache images, and other small files
-
-### File monitoring and manual scanning
-
-Monitor local drive changes in real time (added, deleted, or moved) and update the library automatically; non-local data sources such as NAS can be updated with one-click scanning
-
-### Live Photo detection
-
-When a photo and a video with the same filename are found in the same directory, automatically associate them as a Live Photo
+- **Build a unified local library**: Automatically extract shooting time, location, and other information from EXIF metadata, and display it on the timeline and map pages
+- **Scan local drives**: Add photos from folders across your computer
+- **Back up your phone**: Back up Android or iPhone photos to your computer
+- **Scan external drives**: Browse photos and videos on portable drives
+- **Scan NAS media**: Scan and index photos and videos on NAS directly through SMB, without copying files to your computer first
+- **Connect WebDAV storage**: Bring photos from WebDAV-compatible storage into your library
+- **Flexible scan rules**: Specify scan paths, exclude folders, and configure nested path rules; set a file-size threshold to filter out icons, cache images, and other small files
+- **File monitoring and manual scanning**: Monitor local drive changes in real time (added, deleted, or moved) and update the library automatically; non-local data sources such as NAS can be updated with one-click scanning
+- **Live Photo detection**: When a photo and a video with the same filename are found in the same directory, automatically associate them as a Live Photo
 
 ![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.webp?raw=true)
 
@@ -147,29 +121,12 @@ When a photo and a video with the same filename are found in the same directory,
 
 Install the Self Photos mobile app and pair it with the desktop app on the same local network to back up photos and videos from Android and iOS devices to your computer or an external drive.
 
-### Automatic backup
-
-After selecting mobile albums, new photos and videos sync automatically to your computer
-
-### Back up by date range
-
-Back up only photos and videos from a recent period, or choose the full time range
-
-### Back up by type
-
-Choose to back up only photos, only videos, or both by default
-
-### Original quality
-
-Save original photos and videos without compression or quality loss
-
-### Independent multi-device management
-
-Set separate backup folders for different phones, with rules for generated subfolders and filenames, such as `E:/Backup/iPhone 16 Pro Max/2025/2025-12/2025.12.01_IMG_1234.jpg`
-
-### Local network transfer
-
-Backups do not use mobile data; speed depends on your local network and disk performance
+- **Automatic backup**: After selecting mobile albums, new photos and videos sync automatically to your computer
+- **Back up by date range**: Back up only photos and videos from a recent period, or choose the full time range
+- **Back up by type**: Choose to back up only photos, only videos, or both by default
+- **Original quality**: Save original photos and videos without compression or quality loss
+- **Independent multi-device management**: Set separate backup folders for different phones, with rules for generated subfolders and filenames, such as `E:/Backup/iPhone 16 Pro Max/2025/2025-12/2025.12.01_IMG_1234.jpg`
+- **Local network transfer**: Backups do not use mobile data; speed depends on your local network and disk performance
 
 ![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.webp?raw=true)
 
@@ -177,21 +134,10 @@ Backups do not use mobile data; speed depends on your local network and disk per
 
 Self Photos automatically organizes your library by the actual shooting time of photos and videos, parsing EXIF metadata to extract accurate shooting times.
 
-### Fast date jumping
-
-Quickly jump to a specific year, month, or day using the timeline and date navigation
-
-### Smooth browsing for large libraries
-
-Optimized desktop experience that stays fluid even with millions of photos
-
-### Hover preview
-
-Hover to quickly preview photos and videos, making browsing and filtering much faster
-
-### Built-in video player
-
-Play videos directly in the app, with format support depending on your system codecs
+- **Fast date jumping**: Quickly jump to a specific year, month, or day using the timeline and date navigation
+- **Smooth browsing for large libraries**: Optimized desktop experience that stays fluid even with millions of photos
+- **Hover preview**: Hover to quickly preview photos and videos, making browsing and filtering much faster
+- **Built-in video player**: Play videos directly in the app, with format support depending on your system codecs
 
 ![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.webp?raw=true)
 
@@ -199,29 +145,12 @@ Play videos directly in the app, with format support depending on your system co
 
 Self Photos intelligently recognizes faces in photos and videos, automatically groups the same person into a manageable person, and makes them available across the timeline, folder, and other pages.
 
-### Automatic face grouping
-
-Intelligently recognize faces in photos and videos, and automatically merge multiple faces of the same person into one person for centralized display
-
-### Name and pin people
-
-Name recognized people and pin them so you can quickly find the important ones
-
-### Search by person
-
-Search for photos and videos by person in any photo list
-
-### Find group photos
-
-Select multiple people at the same time to quickly find photos that include all of them
-
-### Hide people you don't want to see
-
-Hide any person with one click if you don't want them to appear while browsing
-
-### Custom person cover
-
-Change the cover photo for each person and choose the most representative one
+- **Automatic face grouping**: Intelligently recognize faces in photos and videos, and automatically merge multiple faces of the same person into one person for centralized display
+- **Name and pin people**: Name recognized people and pin them so you can quickly find the important ones
+- **Search by person**: Search for photos and videos by person in any photo list
+- **Find group photos**: Select multiple people at the same time to quickly find photos that include all of them
+- **Hide people you don't want to see**: Hide any person with one click if you don't want them to appear while browsing
+- **Custom person cover**: Change the cover photo for each person and choose the most representative one
 
 ![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.webp?raw=true)
 
@@ -229,51 +158,20 @@ Change the cover photo for each person and choose the most representative one
 
 Self Photos includes built-in AI models that understand the content of photos and videos, and lets you search your library directly using natural language.
 
-### AI content recognition
-
-AI models intelligently recognize subjects, scenes, and details in photos and videos, powering search by text
-
-### Natural language search
-
-Enter natural language to search for matching photos and videos, without manual tagging
-
-### Accurate long queries
-
-Feel free to search with long sentences, such as "a child playing with a blue balloon while their parents kiss in the background," and the AI will accurately find the target photo and rank it first
-
-### Smart categories
-
-Common themes are categorized by default, so you can view results as soon as you open them
-
-### Advanced Search
-
-Describe a scene, find a video, read text in images with OCR, or search by filename.
-
-### Find images by description
-
-Describe what you are looking for in natural language
-
-### Search videos
-
-Find videos in your library by content
-
-### Search text in images (OCR)
-
-Locate photos containing text
-
-### Search filenames
-
-Find files directly by name
-
-### Combine dozens of filters
-
-Stack conditions such as capture date, people, and location. For example, find a Live Photo featuring a friend, taken at night in a particular city last year. Filter by capture date, people, city, rating, Live Photo status, time of day, photo shape, file size, file format, image dimensions, phone brand, and more.
+- **AI content recognition**: AI models intelligently recognize subjects, scenes, and details in photos and videos, powering search by text
+- **Natural language search**: Enter natural language to search for matching photos and videos, without manual tagging
+- **Accurate long queries**: Feel free to search with long sentences, such as "a child playing with a blue balloon while their parents kiss in the background," and the AI will accurately find the target photo and rank it first
+- **Smart categories**: Common themes are categorized by default, so you can view results as soon as you open them
+- **Advanced Search**: Describe a scene, find a video, read text in images with OCR, or search by filename.
+- **Find images by description**: Describe what you are looking for in natural language
+- **Search videos**: Find videos in your library by content
+- **Search text in images (OCR)**: Locate photos containing text
+- **Search filenames**: Find files directly by name
+- **Combine dozens of filters**: Stack conditions such as capture date, people, and location. For example, find a Live Photo featuring a friend, taken at night in a particular city last year. Filter by capture date, people, city, rating, Live Photo status, time of day, photo shape, file size, file format, image dimensions, phone brand, and more.
 
 ![Screenshot: advanced search](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/selfphotos-advanced-search.webp?raw=true)
 
-### Smart Categories
-
-AI recognizes scenes in your photos and groups similar moments, so you can revisit the memories you have in mind. Common scenes are organized automatically, including meals together, birthdays, weddings, camping, hiking, sunsets, beaches, flowers, cats, dogs, museums, hot pot, cycling, skiing, fireworks, swimming, castles, ruins, documents, maps, receipts, tickets, cakes, fruit, desserts, barbecue, bread, lakes, forests, rivers, snow, waterfalls, trees, leaves, horses, rabbits, birds, and ocean.
+- **Smart Categories**: AI recognizes scenes in your photos and groups similar moments, so you can revisit the memories you have in mind. Common scenes are organized automatically, including meals together, birthdays, weddings, camping, hiking, sunsets, beaches, flowers, cats, dogs, museums, hot pot, cycling, skiing, fireworks, swimming, castles, ruins, documents, maps, receipts, tickets, cakes, fruit, desserts, barbecue, bread, lakes, forests, rivers, snow, waterfalls, trees, leaves, horses, rabbits, birds, and ocean.
 
 ![Screenshot: smart categories](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/selfphotos-smart-catalog.webp?raw=true)
 
@@ -281,21 +179,10 @@ AI recognizes scenes in your photos and groups similar moments, so you can revis
 
 Tell your AI Agent how you want your photos organized. It can understand images, find the right photos, and create folders or albums to take the job from search through filing.
 
-### Read and understand images
-
-AI Agents can understand the content of your photos
-
-### Find photos
-
-Ask for the photos you have in mind and let the Agent find them
-
-### Create folders
-
-Let the Agent organize photos into folders
-
-### Create albums
-
-Let the Agent collect photos into albums
+- **Read and understand images**: AI Agents can understand the content of your photos
+- **Find photos**: Ask for the photos you have in mind and let the Agent find them
+- **Create folders**: Let the Agent organize photos into folders
+- **Create albums**: Let the Agent collect photos into albums
 
 ![Screenshot: agent organizing a photo library](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/selfphotos-agent-case.webp?raw=true)
 
@@ -334,7 +221,7 @@ Services like Google Photos and Immich de-emphasize folder structure. As a local
 If your photos include location information, Self Photos can show them on a map.
 
 - **Review photos by place**: quickly find photos and videos taken at a location from the map
-- **Privacy first**: location information is used only locally for indexing and display, never uploaded to the cloud
+- **Privacy first**: Self Photos is local-first and privacy-first. Your photo assets always remain local, and are never uploaded to the cloud, including metadata.
 
 ![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.webp?raw=true)
 
