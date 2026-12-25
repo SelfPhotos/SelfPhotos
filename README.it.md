@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.png?raw=true" height="80" alt="Self Photos Logo" />
+  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.webp?raw=true" height="80" alt="Self Photos Logo" />
   <p>Self Photos</p>
 </h1>
 
@@ -20,7 +20,7 @@
 - 📚 **Album tematici**: raccogli foto da fonti diverse negli album senza spostare i file originali.
 - 🔒 **Impegno per la privacy**: le foto restano sempre in locale e non vengono mai caricate sul cloud.
 
-![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.png?raw=true)
+![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.webp?raw=true)
 
 > 👏 Unisciti a [Discord](https://discord.gg/VCqXcAz6Js) | Seguici su [X(Twitter)](https://x.com/wikkefly)
 
@@ -34,7 +34,7 @@ Self Photos può scansionare foto e video dal computer, da unità esterne e NAS 
 - **Monitoraggio dei file e scansione manuale**: monitorare in tempo reale le modifiche alle unità locali (aggiunte, eliminazioni o spostamenti) e aggiornare automaticamente la libreria; aggiornare con un clic le fonti non locali come il NAS
 - **Rilevamento Live Photo**: quando nella stessa cartella vengono trovati una foto e un video con lo stesso nome, associarli automaticamente come Live Photo
 
-![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.png?raw=true)
+![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.webp?raw=true)
 
 ## 2. Eseguire il backup degli album mobili sul computer
 
@@ -47,7 +47,7 @@ Installa l’app mobile Self Photos e abbinala all’app desktop sulla stessa re
 - **Gestione indipendente di più dispositivi**: imposta cartelle di backup separate per telefoni diversi, con regole per sottocartelle e nomi file, ad esempio `E:/Backup/iPhone 16 Pro Max/2025/2025-12/2025.12.01_IMG_1234.jpg`
 - **Trasferimento sulla rete locale**: i backup non consumano dati mobili; la velocità dipende dalla rete locale e dalle prestazioni del disco
 
-![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.png?raw=true)
+![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.webp?raw=true)
 
 ## 3. Rivivere i ricordi con la timeline
 
@@ -58,7 +58,7 @@ Self Photos organizza automaticamente la libreria in base all’ora effettiva de
 - **Anteprima al passaggio del mouse**: visualizza rapidamente foto e video in anteprima passando il mouse, per navigare e filtrare molto più velocemente
 - **Lettore video integrato**: riproduci i video direttamente nell’app; il supporto dei formati dipende dai codec del sistema
 
-![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.png?raw=true)
+![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.webp?raw=true)
 
 ## 4. Riconoscimento facciale
 
@@ -71,7 +71,7 @@ Self Photos riconosce in modo intelligente i volti nelle foto e nei video, raggr
 - **Nascondere le persone indesiderate**: nascondi con un clic una persona che non vuoi visualizzare durante la navigazione
 - **Copertina personalizzata**: cambia la foto di copertina di ogni persona e scegli quella più rappresentativa
 
-![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.png?raw=true)
+![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.webp?raw=true)
 
 ## 5. Riconoscimento delle immagini con IA e ricerca testuale
 
@@ -82,8 +82,6 @@ Self Photos include modelli IA integrati che comprendono il contenuto di foto e 
 - **Query lunghe e precise**: cerca frasi lunghe come «un bambino gioca con un palloncino blu mentre i suoi genitori si baciano sullo sfondo»; l’IA troverà con precisione la foto e la posizionerà al primo posto
 - **Categorie intelligenti**: i temi comuni sono categorizzati per impostazione predefinita e mostrano i risultati appena vengono aperti
 
-![Screenshot: AI search](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/vision-search.png?raw=true)
-
 ## 6. Rilevamento dei duplicati e pulizia con un clic
 
 - **Rilevamento dei duplicati**: identifica intelligentemente foto e video duplicati, inclusi quelli tra dischi locali e NAS
@@ -91,7 +89,7 @@ Self Photos include modelli IA integrati che comprendono il contenuto di foto e 
 - **Selezione manuale o automatica**: scegli manualmente i file da eliminare in ogni gruppo oppure ordina per nome, percorso, dimensione o numero di duplicati e conserva il primo, l’ultimo o i file della directory corrente
 - **Pulizia con un clic**: dopo la selezione multipla, sposta i file selezionati nel cestino. Per i file SMB, che non dispongono di cestino, l’app chiederà conferma prima dell’eliminazione permanente
 
-![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.png?raw=true)
+![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.webp?raw=true)
 
 ## 7. Esplorare e gestire la struttura delle cartelle locali
 
@@ -101,7 +99,7 @@ Servizi come Google Photos e Immich danno meno importanza alla struttura delle c
 - **Gestire come in Esplora file o Finder**: sposta, copia, elimina e rinomina i file direttamente nell’app, senza passare a Explorer o Finder
 - **I futuri agenti comprenderanno la gerarchia**: il futuro agente di gestione fotografica userà la gerarchia delle cartelle come contesto per riconoscere meglio le foto e aiutarti a organizzarle
 
-![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.png?raw=true)
+![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.webp?raw=true)
 
 ## 8. Rivivere i ricordi sulla mappa
 
@@ -110,19 +108,9 @@ Se le foto includono informazioni sulla posizione, Self Photos può mostrarle su
 - **Rivedere le foto per luogo**: trova rapidamente sulla mappa foto e video scattati in una posizione
 - **Privacy prima di tutto**: le informazioni sulla posizione vengono usate solo localmente per l’indicizzazione e la visualizzazione e non vengono mai caricate sul cloud
 
-![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.png?raw=true)
+![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.webp?raw=true)
 
-## 9. Album
-
-Oltre all’organizzazione automatica per tempo, posizione e cartella, Self Photos include album per raccogliere attivamente media di viaggi, famiglia, progetti, vacanze o qualsiasi tema.
-
-- **Creare album tematici**: raccogli foto e video da fonti e date diverse in un unico album
-- **Conservare i file originali al loro posto**: gli album organizzano e mostrano i media senza spostare i file originali
-- **Ideali per raccolte a lungo termine**: matrimoni, crescita dei figli, raccolte di viaggi, risorse creative e altro possono avere ciascuno il proprio album
-
-![Screenshot: album](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/album.png?raw=true)
-
-## 10. Il nostro forte impegno per la privacy
+## 9. Il nostro forte impegno per la privacy
 
 - **Privacy prima di tutto**: Self Photos è locale e orientato alla privacy. Le tue foto, inclusi i metadati, restano sempre in locale e non vengono mai caricate sul cloud
 - **Garanzia di sicurezza**: non modifichiamo né eliminiamo le tue foto a meno che tu non scelga di farlo mentre le organizzi nell’app. Per impostazione predefinita, le eliminazioni spostano solo i file nel cestino, lasciandoti la possibilità di recuperare gli errori

@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.png?raw=true" height="80" alt="Self Photos Logo" />
+  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.webp?raw=true" height="80" alt="Self Photos Logo" />
   <p>Self Photos</p>
 </h1>
 
@@ -20,7 +20,7 @@
 - 📚 **थीम वाले एल्बम**: मूल फ़ाइलों को स्थानांतरित किए बिना अलग-अलग स्रोतों की फ़ोटो को एल्बम में एकत्र करें।
 - 🔒 **गोपनीयता का वादा**: फ़ोटो हमेशा स्थानीय रहती हैं और कभी भी क्लाउड पर अपलोड नहीं की जातीं।
 
-![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.png?raw=true)
+![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.webp?raw=true)
 
 > 👏 [Discord](https://discord.gg/VCqXcAz6Js) से जुड़ें | [X(Twitter)](https://x.com/wikkefly) पर हमें फ़ॉलो करें
 
@@ -34,7 +34,7 @@ Self Photos कंप्यूटर, बाहरी ड्राइव और 
 - **फ़ाइल निगरानी और मैन्युअल स्कैन**: स्थानीय ड्राइव में होने वाले बदलाव (जोड़ना, हटाना या स्थानांतरित करना) रीयल टाइम में देखें और लाइब्रेरी को अपने आप अपडेट करें; NAS जैसे गैर-स्थानीय स्रोतों को एक क्लिक में स्कैन करें
 - **Live Photo पहचान**: एक ही फ़ोल्डर में समान फ़ाइल नाम वाली फ़ोटो और वीडियो मिलने पर उन्हें अपने आप Live Photo के रूप में जोड़ें
 
-![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.png?raw=true)
+![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.webp?raw=true)
 
 ## 2. मोबाइल एल्बम का कंप्यूटर पर बैकअप लें
 
@@ -47,7 +47,7 @@ Self Photos मोबाइल ऐप इंस्टॉल करके उस�
 - **कई डिवाइस का स्वतंत्र प्रबंधन**: अलग-अलग फ़ोन के लिए अलग बैकअप फ़ोल्डर और सबफ़ोल्डर व फ़ाइल नाम बनाने के नियम सेट करें, जैसे `E:/Backup/iPhone 16 Pro Max/2025/2025-12/2025.12.01_IMG_1234.jpg`
 - **स्थानीय नेटवर्क ट्रांसफ़र**: बैकअप में मोबाइल डेटा खर्च नहीं होता; गति स्थानीय नेटवर्क और डिस्क के प्रदर्शन पर निर्भर करती है
 
-![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.png?raw=true)
+![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.webp?raw=true)
 
 ## 3. टाइमलाइन के ज़रिए यादों में लौटें
 
@@ -58,7 +58,7 @@ Self Photos फ़ोटो और वीडियो के वास्तव�
 - **होवर प्रीव्यू**: फ़ोटो और वीडियो पर माउस ले जाकर तुरंत प्रीव्यू देखें और ब्राउज़िंग व फ़िल्टरिंग को तेज़ बनाएँ
 - **बिल्ट-इन वीडियो प्लेयर**: ऐप में सीधे वीडियो चलाएँ; फ़ॉर्मेट सपोर्ट सिस्टम कोडेक पर निर्भर करता है
 
-![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.png?raw=true)
+![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.webp?raw=true)
 
 ## 4. चेहरा पहचान
 
@@ -71,7 +71,7 @@ Self Photos फ़ोटो और वीडियो में चेहरो�
 - **नापसंद लोगों को छिपाएँ**: ब्राउज़ करते समय किसी व्यक्ति को न दिखाना हो तो उसे एक क्लिक में छिपाएँ
 - **कस्टम व्यक्ति कवर**: हर व्यक्ति का कवर बदलें और सबसे प्रतिनिधि फ़ोटो चुनें
 
-![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.png?raw=true)
+![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.webp?raw=true)
 
 ## 5. AI इमेज पहचान और टेक्स्ट से खोज
 
@@ -82,8 +82,6 @@ Self Photos में ऐसे अंतर्निहित AI मॉडल �
 - **लंबे प्रश्नों के सटीक परिणाम**: «एक बच्चा नीले गुब्बारे से खेल रहा है और उसके माता-पिता पीछे चुंबन कर रहे हैं» जैसे लंबे वाक्य खोजें; AI सही फ़ोटो खोजकर उसे पहले स्थान पर रखेगा
 - **स्मार्ट श्रेणियाँ**: सामान्य विषय डिफ़ॉल्ट रूप से वर्गीकृत होते हैं और खोलते ही उनके परिणाम दिख जाते हैं
 
-![Screenshot: AI search](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/vision-search.png?raw=true)
-
 ## 6. डुप्लिकेट पहचान और एक-क्लिक सफ़ाई
 
 - **डुप्लिकेट पहचान**: स्थानीय डिस्क और NAS के बीच मौजूद डुप्लिकेट सहित फ़ोटो व वीडियो की डुप्लिकेट फ़ाइलों को पहचानें
@@ -91,7 +89,7 @@ Self Photos में ऐसे अंतर्निहित AI मॉडल �
 - **मैन्युअल या स्वचालित चयन**: हर डुप्लिकेट समूह में हटाने वाली फ़ोटो चुनें, या नाम, पथ, आकार अथवा डुप्लिकेट संख्या के अनुसार क्रमबद्ध करके पहली, आखिरी या वर्तमान डायरेक्टरी की फ़ाइलें रखें
 - **एक-क्लिक सफ़ाई**: बैच चयन के बाद चुनी गई फ़ोटो को रीसायकल बिन में भेजें। SMB फ़ाइलों में रीसायकल बिन न होने पर ऐप स्थायी रूप से हटाने से पहले पूछेगा
 
-![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.png?raw=true)
+![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.webp?raw=true)
 
 ## 7. स्थानीय फ़ोल्डर संरचना के अनुसार ब्राउज़ और प्रबंधन
 
@@ -101,7 +99,7 @@ Google Photos और Immich जैसी सेवाएँ फ़ोल्ड�
 - **फ़ाइल एक्सप्लोरर या Finder की तरह प्रबंधन**: Explorer या Finder पर जाए बिना ऐप में सीधे फ़ाइलों को स्थानांतरित, कॉपी, हटाएँ और नाम बदलें
 - **भविष्य के एजेंट फ़ोल्डर पदानुक्रम समझेंगे**: भविष्य का फ़ोटो-प्रबंधन एजेंट फ़ोल्डर पदानुक्रम को संदर्भ के रूप में इस्तेमाल करके फ़ोटो को बेहतर पहचानेगा और व्यवस्थित करने में मदद करेगा
 
-![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.png?raw=true)
+![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.webp?raw=true)
 
 ## 8. मानचित्र पर यादों में लौटें
 
@@ -110,19 +108,9 @@ Google Photos और Immich जैसी सेवाएँ फ़ोल्ड�
 - **स्थान के अनुसार फ़ोटो देखें**: मानचित्र से किसी स्थान पर ली गई फ़ोटो और वीडियो जल्दी खोजें
 - **गोपनीयता पहले**: स्थान की जानकारी का उपयोग केवल स्थानीय इंडेक्सिंग और प्रदर्शन के लिए होता है और इसे कभी क्लाउड पर अपलोड नहीं किया जाता
 
-![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.png?raw=true)
+![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.webp?raw=true)
 
-## 9. एल्बम
-
-समय, स्थान और फ़ोल्डर के अनुसार स्वचालित संगठन के अलावा Self Photos यात्रा, परिवार, प्रोजेक्ट, छुट्टियों या किसी भी थीम के मीडिया को एकत्र करने के लिए एल्बम देता है।
-
-- **थीम वाले एल्बम बनाएँ**: अलग-अलग स्रोतों और तारीखों की फ़ोटो व वीडियो को एक एल्बम में एकत्र करें
-- **मूल फ़ाइलों को उसी जगह रखें**: एल्बम मूल फ़ाइलों को स्थानांतरित किए बिना मीडिया को व्यवस्थित और प्रदर्शित करते हैं
-- **लंबे समय की संग्रहण के लिए उपयोगी**: शादी, बच्चों का बड़ा होना, यात्रा संग्रह, रचनात्मक सामग्री और अन्य संग्रहों के लिए अलग एल्बम बनाए जा सकते हैं
-
-![Screenshot: album](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/album.png?raw=true)
-
-## 10. गोपनीयता के प्रति हमारी मजबूत प्रतिबद्धता
+## 9. गोपनीयता के प्रति हमारी मजबूत प्रतिबद्धता
 
 - **गोपनीयता पहले**: Self Photos स्थानीय उपयोग और गोपनीयता को प्राथमिकता देता है। मेटाडेटा सहित आपकी फ़ोटो हमेशा स्थानीय रहती हैं और कभी क्लाउड पर अपलोड नहीं होतीं
 - **सुरक्षा की गारंटी**: हम आपकी फ़ोटो को तब तक न बदलते हैं न हटाते हैं जब तक आप ऐप में व्यवस्थित करते समय स्वयं ऐसा न चुनें। डिफ़ॉल्ट रूप से हटाई गई फ़ाइलें केवल रीसायकल बिन में जाती हैं, ताकि गलती होने पर उन्हें वापस पाया जा सके

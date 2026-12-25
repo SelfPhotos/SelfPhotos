@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.png?raw=true" height="80" alt="Self Photos Logo" />
+  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.webp?raw=true" height="80" alt="Self Photos Logo" />
   <p>Self Photos</p>
 </h1>
 
@@ -20,7 +20,7 @@
 - 📚 **Тематические альбомы**: собирайте фото из разных источников в альбомы, не перемещая оригинальные файлы.
 - 🔒 **Конфиденциальность**: фотографии всегда остаются локальными и никогда не загружаются в облако.
 
-![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.png?raw=true)
+![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.webp?raw=true)
 
 > 👏 Присоединяйтесь к [Discord](https://discord.gg/VCqXcAz6Js) | Следите за нами в [X(Twitter)](https://x.com/wikkefly)
 
@@ -34,7 +34,7 @@ Self Photos сканирует фото и видео на компьютере,
 - **Мониторинг файлов и ручное сканирование**: отслеживайте изменения локальных дисков в реальном времени (добавление, удаление или перемещение) и автоматически обновляйте библиотеку; нелокальные источники, например NAS, можно обновить сканированием одним нажатием
 - **Обнаружение Live Photo**: если в одной папке найдены фото и видео с одинаковым именем, автоматически связывайте их как Live Photo
 
-![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.png?raw=true)
+![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.webp?raw=true)
 
 ## 2. Резервное копирование мобильных альбомов на компьютер
 
@@ -47,7 +47,7 @@ Self Photos сканирует фото и видео на компьютере,
 - **Независимое управление несколькими устройствами**: задавайте отдельные папки для разных телефонов и правила формирования подпапок и имён файлов, например `E:/Backup/iPhone 16 Pro Max/2025/2025-12/2025.12.01_IMG_1234.jpg`
 - **Передача по локальной сети**: резервное копирование не использует мобильный интернет; скорость зависит от локальной сети и производительности диска
 
-![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.png?raw=true)
+![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.webp?raw=true)
 
 ## 3. Воспоминания на временной шкале
 
@@ -58,7 +58,7 @@ Self Photos автоматически организует библиотеку
 - **Предпросмотр при наведении**: быстро просматривайте фото и видео при наведении курсора, значительно ускоряя просмотр и фильтрацию
 - **Встроенный видеоплеер**: воспроизводите видео прямо в приложении; поддержка форматов зависит от системных кодеков
 
-![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.png?raw=true)
+![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.webp?raw=true)
 
 ## 4. Распознавание лиц
 
@@ -71,7 +71,7 @@ Self Photos интеллектуально распознаёт лица на ф
 - **Скрытие нежелательных людей**: скрывайте одним нажатием людей, которых не хотите видеть при просмотре
 - **Своя обложка персоны**: меняйте обложку каждого человека и выбирайте наиболее подходящее фото
 
-![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.png?raw=true)
+![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.webp?raw=true)
 
 ## 5. Распознавание изображений ИИ и поиск по тексту
 
@@ -82,8 +82,6 @@ Self Photos включает встроенные модели ИИ, котор�
 - **Точные длинные запросы**: используйте длинные предложения, например «ребёнок играет с синим воздушным шаром, а его родители целуются на заднем плане»; ИИ точно найдёт нужное фото и поставит его первым
 - **Умные категории**: распространённые темы автоматически распределяются по категориям, результаты доступны сразу после открытия
 
-![Screenshot: AI search](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/vision-search.png?raw=true)
-
 ## 6. Поиск дубликатов и очистка одним нажатием
 
 - **Поиск дубликатов**: интеллектуально находите дубли фото и видео, в том числе между локальными дисками и NAS
@@ -91,7 +89,7 @@ Self Photos включает встроенные модели ИИ, котор�
 - **Ручной или автоматический выбор**: в каждой группе выбирайте файлы для удаления вручную либо сортируйте их по имени, пути, размеру или числу дублей и оставляйте первый, последний или файлы из текущего каталога
 - **Очистка одним нажатием**: после массового выбора перемещайте выбранные файлы в корзину. Для файлов SMB, где корзины нет, приложение предупредит перед окончательным удалением, чтобы сохранить возможность восстановления
 
-![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.png?raw=true)
+![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.webp?raw=true)
 
 ## 7. Просмотр и управление по локальной структуре папок
 
@@ -101,7 +99,7 @@ Self Photos включает встроенные модели ИИ, котор�
 - **Управление как в Проводнике или Finder**: перемещайте, копируйте, удаляйте и переименовывайте файлы прямо в приложении, не переключаясь в системный файловый менеджер
 - **Будущие агенты будут понимать иерархию**: будущий агент управления фотографиями будет использовать иерархию папок как контекст, чтобы лучше распознавать фото и помогать с организацией
 
-![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.png?raw=true)
+![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.webp?raw=true)
 
 ## 8. Воспоминания на карте
 
@@ -110,19 +108,9 @@ Self Photos включает встроенные модели ИИ, котор�
 - **Просмотр фото по месту**: быстро находите на карте фото и видео, снятые в определённой локации
 - **Конфиденциальность прежде всего**: данные о местоположении используются только локально для индексации и отображения и никогда не загружаются в облако
 
-![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.png?raw=true)
+![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.webp?raw=true)
 
-## 9. Альбомы
-
-Помимо автоматической организации по времени, местоположению и папкам, Self Photos позволяет собирать в альбомы медиа о путешествиях, семье, проектах, праздниках и других темах.
-
-- **Создание тематических альбомов**: собирайте фото и видео из разных источников и дат в одном альбоме
-- **Оригинальные файлы остаются на месте**: альбомы организуют и показывают медиа, не перемещая оригинальные файлы
-- **Для долгосрочных коллекций**: для свадеб, взросления детей, путешествий, творческих материалов и других коллекций можно создать отдельные альбомы
-
-![Screenshot: album](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/album.png?raw=true)
-
-## 10. Наше твёрдое обязательство по защите конфиденциальности
+## 9. Наше твёрдое обязательство по защите конфиденциальности
 
 - **Конфиденциальность прежде всего**: Self Photos создан с приоритетом локальной работы и приватности. Фото и их метаданные всегда остаются локальными и никогда не отправляются в облако
 - **Гарантия безопасности**: мы не изменяем и не удаляем ваши фотографии, если только вы сами не выберете это при организации файлов в приложении. По умолчанию удаление лишь перемещает файлы в корзину, чтобы ошибку можно было исправить

@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.png?raw=true" height="80" alt="Self Photos Logo" />
+  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.webp?raw=true" height="80" alt="Self Photos Logo" />
   <p>Self Photos</p>
 </h1>
 
@@ -20,7 +20,7 @@
 - 📚 **Albums thématiques** : rassemblez des photos provenant de différentes sources dans des albums sans déplacer les fichiers originaux.
 - 🔒 **Engagement de confidentialité** : les photos restent toujours en local et ne sont jamais envoyées dans le cloud.
 
-![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.png?raw=true)
+![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.webp?raw=true)
 
 > 👏 Rejoignez [Discord](https://discord.gg/VCqXcAz6Js) | Suivez-nous sur [X(Twitter)](https://x.com/wikkefly)
 
@@ -34,7 +34,7 @@ Self Photos peut analyser les photos et vidéos de votre ordinateur, de disques 
 - **Surveillance des fichiers et analyse manuelle** : surveiller en temps réel les changements sur les disques locaux (ajouts, suppressions ou déplacements) et mettre à jour automatiquement la bibliothèque ; actualiser les sources non locales comme un NAS en un clic
 - **Détection des Live Photos** : lorsque la même arborescence contient une photo et une vidéo portant le même nom, les associer automatiquement en Live Photo
 
-![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.png?raw=true)
+![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.webp?raw=true)
 
 ## 2. Sauvegarder les albums mobiles sur votre ordinateur
 
@@ -47,7 +47,7 @@ Installez l’application mobile Self Photos et associez-la à l’application d
 - **Gestion indépendante de plusieurs appareils** : définir des dossiers de sauvegarde séparés pour différents téléphones, avec des règles de sous-dossiers et de noms de fichiers, par exemple `E:/Backup/iPhone 16 Pro Max/2025/2025-12/2025.12.01_IMG_1234.jpg`
 - **Transfert sur le réseau local** : les sauvegardes n’utilisent pas les données mobiles ; la vitesse dépend du réseau local et des performances du disque
 
-![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.png?raw=true)
+![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.webp?raw=true)
 
 ## 3. Revivre ses souvenirs grâce à la chronologie
 
@@ -58,7 +58,7 @@ Self Photos organise automatiquement votre bibliothèque selon la date réelle d
 - **Aperçu au survol** : prévisualiser rapidement les photos et vidéos en passant la souris dessus pour accélérer considérablement la navigation et le tri
 - **Lecteur vidéo intégré** : lire les vidéos directement dans l’application ; les formats pris en charge dépendent des codecs du système
 
-![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.png?raw=true)
+![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.webp?raw=true)
 
 ## 4. Reconnaissance faciale
 
@@ -71,7 +71,7 @@ Self Photos reconnaît intelligemment les visages dans les photos et vidéos, re
 - **Masquer les personnes indésirables** : masquer une personne en un clic si vous ne souhaitez pas la voir pendant la navigation
 - **Photo de couverture personnalisée** : changer la photo de couverture de chaque personne et choisir la plus représentative
 
-![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.png?raw=true)
+![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.webp?raw=true)
 
 ## 5. Reconnaissance d’images par IA et recherche textuelle
 
@@ -82,8 +82,6 @@ Self Photos intègre des modèles d’IA qui comprennent le contenu des photos e
 - **Requêtes longues et précises** : rechercher des phrases longues comme « un enfant joue avec un ballon bleu tandis que ses parents s’embrassent en arrière-plan » ; l’IA trouvera précisément la photo cible et la placera en première position
 - **Catégories intelligentes** : les thèmes courants sont classés par défaut et leurs résultats sont disponibles dès l’ouverture
 
-![Screenshot: AI search](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/vision-search.png?raw=true)
-
 ## 6. Détection des doublons et nettoyage en un clic
 
 - **Détection des doublons** : identifier intelligemment les photos et vidéos en double, y compris entre disques locaux et NAS
@@ -91,7 +89,7 @@ Self Photos intègre des modèles d’IA qui comprennent le contenu des photos e
 - **Sélection manuelle ou automatique** : choisir manuellement les photos à supprimer dans chaque groupe, ou trier par nom, chemin, taille ou nombre de doublons pour conserver la première, la dernière ou les fichiers du répertoire actuel
 - **Nettoyage en un clic** : déplacer les fichiers sélectionnés vers la corbeille après une sélection groupée. Pour les fichiers SMB, qui n’ont pas de corbeille, l’application demande confirmation avant la suppression définitive
 
-![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.png?raw=true)
+![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.webp?raw=true)
 
 ## 7. Parcourir et gérer les médias selon l’arborescence locale
 
@@ -101,7 +99,7 @@ Des services comme Google Photos et Immich accordent moins d’importance à l�
 - **Gérer comme dans l’Explorateur ou le Finder** : déplacer, copier, supprimer et renommer les fichiers directement dans l’application, sans changer d’outil
 - **Les futurs agents comprendront la hiérarchie** : le futur agent de gestion photo utilisera l’arborescence comme contexte pour mieux reconnaître les photos et vous aider à les organiser
 
-![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.png?raw=true)
+![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.webp?raw=true)
 
 ## 8. Revivre ses souvenirs sur une carte
 
@@ -110,19 +108,9 @@ Si vos photos contiennent des informations de localisation, Self Photos peut les
 - **Consulter les photos par lieu** : retrouver rapidement sur la carte les photos et vidéos prises à un endroit donné
 - **La confidentialité avant tout** : les informations de localisation sont utilisées uniquement en local pour l’indexation et l’affichage, et ne sont jamais envoyées dans le cloud
 
-![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.png?raw=true)
+![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.webp?raw=true)
 
-## 9. Albums
-
-En plus de l’organisation automatique par date, lieu et dossier, Self Photos propose des albums pour rassembler activement des médias de voyage, de famille, de projets, de vacances ou de tout autre thème.
-
-- **Créer des albums thématiques** : rassembler dans un album des photos et vidéos provenant de sources et de dates différentes
-- **Conserver les fichiers originaux à leur place** : les albums organisent et affichent les médias sans déplacer les fichiers originaux
-- **Idéal pour les collections durables** : mariages, croissance des enfants, voyages, ressources créatives et bien plus peuvent avoir leur propre album
-
-![Screenshot: album](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/album.png?raw=true)
-
-## 10. Notre engagement fort en faveur de la confidentialité
+## 9. Notre engagement fort en faveur de la confidentialité
 
 - **La confidentialité avant tout** : Self Photos privilégie le local et la confidentialité. Vos photos, y compris leurs métadonnées, restent toujours en local et ne sont jamais envoyées dans le cloud
 - **Garantie de sécurité** : nous ne modifions ni ne supprimons vos photos que si vous le choisissez lors de leur organisation dans l’application. Par défaut, les suppressions déplacent seulement les fichiers vers la corbeille afin de pouvoir récupérer une erreur

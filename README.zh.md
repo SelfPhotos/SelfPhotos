@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.png?raw=true" height="80" alt="爱看相册 Logo" />
+  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.webp?raw=true" height="80" alt="爱看相册 Logo" />
   <p>爱看相册</p>
 </h1>
 
@@ -20,7 +20,7 @@
 - 📚 **主题相册**：把不同来源的照片归入相册，组织展示而不移动原文件。
 - 🔒 **隐私承诺**：照片永远留在本地，不上传云端，充分尊重、保障您的隐私安全。
 
-![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.png?raw=true)
+![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.webp?raw=true)
 
 > 👏 扫码关注微信公众号，加入交流群，获取最新内部信息和福利。
 >
@@ -36,7 +36,7 @@
 - **文件监控与手动扫描**：实时监控本地硬盘媒体变化（新增、删除、移动），并快速自动更新媒体库；非本地数据源（NAS）可一键扫描更新媒体库
 - **Live Photo 自动识别**：检测到相同目录内一张照片和一个视频的文件名相同，则软件内自动关联为 Live Photo
 
-![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.png?raw=true)
+![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.webp?raw=true)
 
 ## 二、手机相册自动备份到电脑
 
@@ -49,7 +49,7 @@
 - **多设备独立管理**：可为不同手机设置不同备份目录，并支持按规则生成子文件夹和文件名，例如 `E:/Backup/iPhone 16 Pro Max/2025/2025-12/2025.12.01_IMG_1234.jpg`
 - **局域网传输**：传输不消耗移动流量，速度取决于你的本地网络和硬盘性能
 
-![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.png?raw=true)
+![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.webp?raw=true)
 
 ## 三、按拍摄时间整理时间轴
 
@@ -60,7 +60,7 @@
 - **悬浮预览**：鼠标悬停即可快速预览照片和视频，大幅提升筛选与浏览效率
 - **内置视频播放器**：直接在应用中播放视频，支持格式取决于系统解码器
 
-![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.png?raw=true)
+![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.webp?raw=true)
 
 ## 四、人脸识别
 
@@ -73,7 +73,7 @@
 - **隐藏不想看到的人**：不希望在浏览中出现的人物可以一键隐藏
 - **自定义人物封面**：可为每个人物切换封面图，选出最有代表性的一张
 
-![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.png?raw=true)
+![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.webp?raw=true)
 
 ## 五、AI图像识别及以文搜图
 
@@ -84,7 +84,7 @@
 - **长句精准定位**：可以放心搜索长句子，例如“小孩在玩一个蓝色的气球，背后是他的父母在亲吻”，AI 会准确找到目标照片并排在结果首位
 - **智能分类**：常见主题默认完成分类，打开后即可直接查看结果
 
-![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/vision-search.png?raw=true)
+![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/vision-search.webp?raw=true)
 
 ## 六、重复文件检测与一键清理
 
@@ -93,7 +93,7 @@
 - **手动选择和自动选择**：每个重复组，你可以手动选择要删除的照片，或者按文件名、路径名、文件大小、重复数量排序后，选择保留每组第一个、最后一个，或当前目录中的文件，从而快速选择
 - **一键清理**：在批量选择后，可以点击将所选照片全部移动到回收站，完成清理。对于 SMB 上的文件，没有回收站的概念，会弹出提示是否彻底删除，避免失去反悔恢复的机会。
 
-![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.png?raw=true)
+![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.webp?raw=true)
 
 ## 七、按本地目录结构展示/操作
 
@@ -103,7 +103,7 @@ Google Photos、Immich 等在线照片管理服务，都在淡化“目录结构
 - **像资源管理器/访达一样可操作**：移动、复制、删除、重命名都可以在软件内完成，不用再去资源管理器或访达里操作了
 - **未来 Agent 感知目录层级**：未来照片管理 Agent 上线后，会感知目录层级，并以此作为上下文，更好地识别照片并协助你整理
 
-![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.png?raw=true)
+![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.webp?raw=true)
 
 ## 八、在地图上查看回忆
 
@@ -112,7 +112,7 @@ Google Photos、Immich 等在线照片管理服务，都在淡化“目录结构
 - **按地点回看照片**：从地图上的位置快速找到当时拍摄的照片视频
 - **隐私优先**：位置信息只在本地用于索引和展示，不会上传到云端
 
-![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.png?raw=true)
+![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.webp?raw=true)
 
 ## 九、相册功能
 
@@ -122,7 +122,7 @@ Google Photos、Immich 等在线照片管理服务，都在淡化“目录结构
 - **保留原文件位置**：相册用于组织和展示，不需要移动原始文件
 - **适合长期收藏**：婚礼、宝宝成长、旅行合集、作品素材等都可以独立成册
 
-![Screenshot: album](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/album.png?raw=true)
+![Screenshot: album](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/album.webp?raw=true)
 
 ## 十、对隐私的郑重承诺
 

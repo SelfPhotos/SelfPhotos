@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.png?raw=true" height="80" alt="Self Photos Logo" />
+  <img src="https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/logo.webp?raw=true" height="80" alt="Self Photos Logo" />
   <p>Self Photos</p>
 </h1>
 
@@ -20,7 +20,7 @@
 - 📚 **テーマ別アルバム**: 元のファイルを移動せず、さまざまな場所の写真をアルバムにまとめられます。
 - 🔒 **プライバシーへの取り組み**: 写真は常にローカルに残り、クラウドにアップロードされることはありません。
 
-![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.png?raw=true)
+![Screenshot: desktop app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/self-photos-screenshot.webp?raw=true)
 
 > 👏 [Discord](https://discord.gg/VCqXcAz6Js) に参加 | [X(Twitter)](https://x.com/wikkefly) でフォロー
 
@@ -34,7 +34,7 @@ Self Photos はパソコン、外付けドライブ、NAS の写真や動画を�
 - **ファイル監視と手動スキャン**: ローカルドライブの追加・削除・移動をリアルタイムで監視してライブラリを自動更新。NAS などの非ローカルソースはワンクリックで更新
 - **Live Photo の検出**: 同じフォルダに同じファイル名の写真と動画がある場合、自動的に Live Photo として関連付け
 
-![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.png?raw=true)
+![Screenshot: scan select](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/scan-screenshot.webp?raw=true)
 
 ## 2. モバイルアルバムをパソコンにバックアップ
 
@@ -47,7 +47,7 @@ Self Photos のモバイルアプリをインストールし、同じローカ�
 - **複数デバイスを個別管理**: 電話ごとに別のバックアップフォルダを設定し、サブフォルダやファイル名のルールを指定できます。例: `E:/Backup/iPhone 16 Pro Max/2025/2025-12/2025.12.01_IMG_1234.jpg`
 - **ローカルネットワーク転送**: モバイルデータ通信は使用しません。速度はローカルネットワークとディスク性能によって決まります
 
-![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.png?raw=true)
+![Screenshot: mobile app](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/screenshot-mobile.webp?raw=true)
 
 ## 3. タイムラインで思い出を振り返る
 
@@ -58,7 +58,7 @@ Self Photos は写真と動画の実際の撮影時刻に基づいてライブ�
 - **ホバーでプレビュー**: マウスを乗せるだけで写真や動画をすばやくプレビューでき、閲覧と絞り込みを効率化
 - **内蔵ビデオプレーヤー**: アプリ内で動画を直接再生。対応形式はシステムのコーデックによって異なります
 
-![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.png?raw=true)
+![Screenshot: timeline](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/timeline.webp?raw=true)
 
 ## 4. 顔認識
 
@@ -71,7 +71,7 @@ Self Photos は写真や動画の顔をインテリジェントに認識し、�
 - **見たくない人物を非表示**: 閲覧中に表示したくない人物をワンクリックで非表示
 - **人物カバーをカスタマイズ**: 人物ごとにカバー写真を変更し、最も代表的な写真を選択
 
-![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.png?raw=true)
+![Screenshot: face recognition](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/face-recognition.webp?raw=true)
 
 ## 5. AI 画像認識とテキスト検索
 
@@ -82,7 +82,7 @@ Self Photos には写真や動画の内容を理解する AI モデルが組み�
 - **長い検索文にも正確に対応**: 「子どもが青い風船で遊び、背景で両親がキスしている」のような長い文章でも検索でき、AI が対象の写真を正確に見つけて最上位に表示
 - **スマートカテゴリ**: よくあるテーマはデフォルトで分類され、開くとすぐに結果を確認可能
 
-![Screenshot: AI search](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/vision-search.png?raw=true)
+![Screenshot: AI search](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/vision-search.webp?raw=true)
 
 ## 6. 重複検出とワンクリック整理
 
@@ -91,7 +91,7 @@ Self Photos には写真や動画の内容を理解する AI モデルが組み�
 - **手動または自動選択**: 各重複グループで削除する写真を手動選択するか、ファイル名、パス、サイズ、重複数で並べ替え、最初・最後・現在のディレクトリのファイルを残すよう選択
 - **ワンクリック整理**: 一括選択したファイルをゴミ箱へ移動。ゴミ箱のない SMB ファイルは、復元の機会を失わないよう完全削除の前に確認します
 
-![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.png?raw=true)
+![Screenshot: duplicate detection](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/duplicate.webp?raw=true)
 
 ## 7. ローカルのフォルダ構造で閲覧・管理
 
@@ -101,7 +101,7 @@ Google Photos や Immich などのサービスは、フォルダ構造を重視�
 - **エクスプローラーや Finder のように管理**: エクスプローラーや Finder に切り替えず、アプリ内でファイルを移動、コピー、削除、名前変更
 - **将来のエージェントがフォルダ階層を理解**: 将来の写真管理エージェントはフォルダ階層をコンテキストとして利用し、写真をより正確に認識して整理を支援
 
-![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.png?raw=true)
+![Screenshot: folder view](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/folder.webp?raw=true)
 
 ## 8. 地図で思い出を振り返る
 
@@ -110,7 +110,7 @@ Google Photos や Immich などのサービスは、フォルダ構造を重視�
 - **場所から写真を確認**: 地図からその場所で撮影した写真や動画をすばやく検索
 - **プライバシーを優先**: 位置情報はインデックス作成と表示のためにローカルでのみ使用され、クラウドへアップロードされることはありません
 
-![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.png?raw=true)
+![Screenshot: map](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/map-screenshot.webp?raw=true)
 
 ## 9. アルバム
 
@@ -120,7 +120,7 @@ Google Photos や Immich などのサービスは、フォルダ構造を重視�
 - **元のファイルをそのまま維持**: アルバムは元のファイルを移動せずにメディアを整理・表示
 - **長期的なコレクションに最適**: 結婚式、子どもの成長、旅行コレクション、クリエイティブ素材などをそれぞれ独立したアルバムで管理
 
-![Screenshot: album](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/album.png?raw=true)
+![Screenshot: album](https://github.com/SelfPhotos/SelfPhotos/blob/main/assets/album.webp?raw=true)
 
 ## 10. プライバシーへの強い取り組み
 
